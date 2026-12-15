@@ -10,3 +10,11 @@ body{overflow-x:clip}.button span[aria-hidden]{font-size:0}.button span[aria-hid
 .software-grid article:nth-child(1):before{color:#dfc1a3;background:#31251c}
 .software-grid article:nth-child(2):before{color:#b9d6ee;background:#1d2a35}
 .software-grid article:nth-child(3):before{color:#c9bce9;background:#292335}
+
+/* Vistas de ejemplo de interfaces web. */
+.photo,.passengers,.logistics{aspect-ratio:1.55;background-size:contain;background-repeat:no-repeat;background-position:center;background-color:#f5f5f3}
+.clothes{background-image:url(proyectos/web-ropa.webp)}
+.cars{background-image:url(proyectos/web-autos.webp)}
+.homes{background-image:url(proyectos/web-casas.webp)}
+.passengers{background-image:url(proyectos/web-pasajes.webp);background-color:#eef2f6}
+.logistics{background-image:url(proyectos/web-logistica.webp);background-color:#f3f6fb}
